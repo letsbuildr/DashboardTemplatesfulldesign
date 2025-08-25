@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-text-primary font-manrope;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-card shadow-card border border-gray-200;
+  }
+  
+  .metric-card {
+    @apply card p-6 space-y-4;
+  }
+  
+  .chart-container {
+    @apply card p-6;
+  }
+}
