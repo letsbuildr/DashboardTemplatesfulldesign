@@ -22,7 +22,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeSection, onSectionChange
     { name: 'Dashboard', icon: DashboardIcon, id: 'dashboard' },
     { name: 'Sales Analytics', icon: SalesAnalyticsIcon, id: 'sales-analytics' },
     { name: 'Inventory Analytics', icon: InventoryIcon, id: 'inventory' },
-    { name: 'Customer Analytics', icon: CustomerAnalyticsIcon, id: 'customer' },
+    { name: 'Customer Analytics', icon: CustomerAnalyticsIcon, id: 'customer-analytics' },
     { name: 'Marketing', icon: MarketingIcon, id: 'marketing' },
     { name: 'Logistics', icon: LogisticsIcon, id: 'logistics' },
     { name: 'Bulk mode', icon: BulkModeIcon, id: 'bulk-mode' },

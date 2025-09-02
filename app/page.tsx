@@ -14,6 +14,7 @@ import { SalesPerformance } from '@/components/ui/sales-performance';
 import { ProductRegions } from '@/components/ui/product-regions';
 import { DashboardOverview } from '@/components/ui/dashboard-overview';
 import { InventoryAnalytics } from '@/components/ui/inventory-analytics';
+import CustomerAnalytics from '@/components/ui/customer-analytics';
 import { DollarIcon, AchievementIcon, BusinessDealIcon } from '@/components/ui/icons';
 import { processFile } from '@/lib/data-processor';
 import { chatGPTService, AnalysisResult } from '@/lib/chatgpt-service';
@@ -199,6 +200,8 @@ export default function Dashboard() {
         return renderSalesAnalyticsContent();
       case 'inventory':
         return <InventoryAnalytics />;
+      case 'customer-analytics':
+        return <CustomerAnalytics />;
       default:
         return (
           <div className="text-center py-12">
